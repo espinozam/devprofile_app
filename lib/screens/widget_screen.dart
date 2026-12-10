@@ -6,12 +6,8 @@ class WidgetScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Widgets'),
-      ),
-      body: Center(
-        child: const Text('Widget Screen'),
-      )
+      appBar: AppBar(title: const Text('Widgets')),
+      body: Center(child: const Text('Widget Screen')),
     );
   }
 }

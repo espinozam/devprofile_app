@@ -1,5 +1,3 @@
-
-
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -8,13 +6,8 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('DevProfile M3'),
-      ),
-      body: const Center(
-        child: Text('Home Screen'),
-      )
+      appBar: AppBar(title: const Text('DevProfile M3')),
+      body: Center(child: Text('Home Screen')),
     );
   }
 }
-
