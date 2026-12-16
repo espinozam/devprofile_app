@@ -4,6 +4,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:devprofile_app/models/persona.dart';
+import 'package:devprofile_app/widgets/profile_card.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -20,7 +21,16 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('DevProfile M3')),
-      body: Center(child: Text('Home Screen')),
+      body: Padding(
+        padding: const EdgeInsets.all(16), // margen de pantalla
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch, //los hijos ocupan el ancho del eje horizontal
+          children: [
+            // mostrar tarjeta
+            ProfileCard(persona: _persona),
+          ],
+        ),
+      ),
     );
   }
 }
