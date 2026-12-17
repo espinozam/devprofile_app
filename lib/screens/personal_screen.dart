@@ -1,7 +1,8 @@
-// PersonalScreen es StatefulWidget porque usa u controller (TextEditingController) para
-// cada campo del formulario. Se crean en initState() y se liberan en dispose()
-// para no gastar memoria.
+// PersonalScreen es StatefulWidget porque usa un controller (TextEditingController)
+// para cada campo del formulario. Se crean en initState() y se liberan en
+// dispose() para no gastar memoria.
 // También necesita setState() para mostrar la fecha elegida en el showDatePicker.
+
 import 'package:flutter/material.dart';
 import 'package:devprofile_app/models/persona.dart';
 
@@ -130,9 +131,10 @@ class _PersonalScreenState extends State<PersonalScreen> {
             ),
             const SizedBox(height: 12),
 
-            // email
+            // email: teclado con @
             TextFormField(
               controller: _emailController,
+              keyboardType: TextInputType.emailAddress,
               decoration: const InputDecoration(labelText: 'Email'),
               validator: _validarObligatorio,
             ),
@@ -147,7 +149,7 @@ class _PersonalScreenState extends State<PersonalScreen> {
             ),
             const SizedBox(height: 12),
 
-            // fecha de solo lectura, al tocar abre el calendario llamando a _seleccionarFecha
+            // fecha de solo lectura: al tocarla abre el calendario
             TextFormField(
               controller: _fechaController,
               readOnly: true,

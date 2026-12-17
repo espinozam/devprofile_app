@@ -18,7 +18,8 @@ class ProfileCard extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
-          mainAxisSize: MainAxisSize.min, //alto minimo, ocupa el alto total de los LisTile
+          // alto mínimo: solo ocupa lo que miden los ListTile
+          mainAxisSize: MainAxisSize.min,
           children: [
             // 3 ListTile para nombre, email y fecha
             ListTile(
@@ -31,7 +32,7 @@ class ProfileCard extends StatelessWidget {
             ),
             ListTile(
               leading: const Icon(Icons.calendar_month),
-              title: Text('Fecha: ${dia}/${mes}/${anio}'),
+              title: Text('Fecha: $dia/$mes/$anio'),
             ),
           ],
         ),
